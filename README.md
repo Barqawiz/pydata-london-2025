@@ -8,7 +8,7 @@ IntelliNode is an open-source library for orchestrating AI workflows using graph
 
 ```bash
 # Basic installation
-pip install intelli
+pip install "intelli[all]"
 
 # With MCP support
 pip install "intelli[mcp]"

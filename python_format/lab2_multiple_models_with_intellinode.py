@@ -25,7 +25,7 @@ In this tutorial, you will learn how to:
 ## Setup and Imports
 """
 
-!pip install intelli python-dotenv
+!pip install "intelli[all]" python-dotenv
 
 import os
 import asyncio
